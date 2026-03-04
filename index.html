@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link rel="stylesheet" href="custom.css">
+    <link rel="stylesheet" href="pico.cyan.css">
+    <link rel="stylesheet" href="styles.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=MedievalSharp&display=swap" rel="stylesheet">
+    <title>VEFÞ2</title>
+</head>
+<header>
+  <div class="animatedbox">
+        <center><h1>Trust Us</h1></center>       
+    </div></header>
+<body>
+
+
+  <header><img src="images\star logo.svg" alt="Vox"></header>
+
+  <dialog id="MyDialog">
+    <article>      
+      <header>
+        <button aria-label="Close" rel="prev" id="CloseDialogButton"></button>
+        <h2>Welcome to VoxTek <span class="icon-pencil"></span></h2>
+        <p>Trust us</p>
+      </header>
+      <form action="index.html" method="get">
+        <label for="name">Name: </label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email: </label>
+        <input type="email" id="email" placeholder="" required>
+
+        <label for="message">Extra Info</label>
+        <textarea id="message" placeholder="message"></textarea>
+
+      <input type="submit">
+      </form>
+    </article>    
+  </dialog>
+
+    <main class="container">
+
+
+    <label for="menutoggle" class="menu-btn">&#124415;</label>
+    <input type="checkbox" id="menutoggle">
+    <nav>
+
+        <ul>
+            <li><a href="#" id="ShowDialogButton">Apply for job</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="info.html">Info about VoxTek</a></li>
+        </ul>
+
+    </nav>
+
+
+        <picture>
+          <source srcset="images\VoxTek_Logo.png" media="(min-width: 1920px)">
+          <source srcset="images\VoxTek_Logo.png" media="(min-width: 1280px)">
+          <source srcset="images\VoxTek_Logo.png" media="(min-width: 960px)">
+          <img src="images\VoxTek_Logo.png" alt="Vox">
+        </picture>
+
+       <center><h2  id="products" >Products</h2></center>
+
+<section class="grid">
+       <table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Size</th>
+      <th>Cost</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td data-label="Name">VoxTek 4k OLED</td>
+      <td data-label="Size">65 inches</td>
+      <td data-label="Cost">€2,700</td>
+
+    </tr>
+    <tr>
+      <td data-label="Name">VoxTek Smart Tv</td>
+      <td data-label="Size">75 inches</td>
+      <td data-label="Cost">€800</td>
+    </tr>
+    <tr>
+      <td data-label="Name">VoxTek 8K TV</td>
+      <td data-label="Size">85 inches</td>
+      <td data-label="Cost">€3,200</td>
+    </tr>
+    <tr>
+      <td data-label="Name">VoxTek Curved UHD 4K</td>
+      <td data-label="Size">65 inches</td>
+      <td data-label="Cost">€1,500</td>
+    </tr>
+  </tbody>
+  <tfoot>
+      <tr>
+        <th data-label="Newest">Newest</th>
+        <td data-label="Size">VoxTek 8K TV</td>
+        <td data-label="Cost">€3,200</td>
+      </tr>
+    </tfoot>
+  </table>
+
+
+
+</section>
+
+        <div class="slideshow">
+        <footer>
+            <p>VoxTek Tv's</p>
+        <div class="slides">
+            <div id="slide1">
+                <img src="images/4k-OLED.png" alt="4k OLED">
+                <p class="visibility">VoxTek 4k OLED</p>
+            </div>
+            <div id="slide2">
+                <img src="images\Smart-Tv.png" alt="smart tv">
+                <p class="visibility">VoxTek Smart Tv</p>
+            </div>
+            <div id="slide3">
+                <img src="images\8K-TV.png" alt="8k tv">
+                <p class="visibility">VoxTek 8K TV</p>
+            </div>
+            <div id="slide4">
+                <img src="images\Curved-UHD 4K.jpg" alt="curved UHD 4k">
+                <p class="visibility">VoxTek Curved UHD 4K</p>
+            </div>
+        </div>
+        </footer>
+
+      
+        <div class="sliderbuttons">
+        <a href="#slide1">1</a>  
+        <a href="#slide2">2</a> 
+        <a href="#slide3">3</a> 
+        <a href="#slide4">4</a>  
+        </div>
+        </div>
+
+
+        <script>
+
+    const ShowDialogButton = document.getElementById("ShowDialogButton");
+    const CloseDialogButton = document.getElementById("CloseDialogButton");
+    const MyDialog = document.getElementById("MyDialog");
+
+    ShowDialogButton.addEventListener("click", function(){
+      MyDialog.showModal();
+    });
+
+    CloseDialogButton.addEventListener("click", function(){
+      MyDialog.close();
+    });
+
+        </script>
+        
+</body>
+</html>

@@ -1,0 +1,226 @@
+body{
+    font-family: "Bebas Neue", sans-serif;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+nav img{
+    width: 100px;
+}
+
+header img{
+    width: 100px;
+
+}
+
+.logo-left{
+    width: 100px;
+    position: fixed;
+    top: 0.5rem;
+    left: 1rem;
+}
+
+nav {
+
+
+    top: 0;
+    background-color: rgba(0, 0, 255, 0.8);
+    padding: 0 1rem;
+    z-index: 100;
+
+}
+
+#menutoggle{
+    display: none;
+    z-index: 100;
+}
+.menu-btn{
+    display: none;
+    z-index: 100;
+    
+}
+
+
+
+form#search{
+    box-shadow: none;
+}
+
+.slideshow{
+
+    width: 500px;
+    margin: auto;
+
+}
+.slides{
+
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: mandatory;
+
+}
+
+.slides > div{
+
+    background-color: aqua;
+    padding: 1em;
+    margin-right: 50px;
+    flex-shrink: 0;
+    width: 500px;
+    scroll-snap-align: start;
+
+}
+
+.sliderbuttons{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.sliderbuttons a{
+    display: inline-flex;
+    background-color: darkblue;
+    color: turquoise;
+    width: 30px;
+    height: 40px;
+    border-radius: 10%;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.slides::-webkit-scrollbar{
+
+    display: none;
+
+}
+.visibility{
+    color: black;
+}
+
+.darkbackround{
+    background-color: darkblue;
+}
+.animatedbox {
+    width: 400px;  
+    padding: 1em;
+    margin: 1em;
+    background-color: cyan;
+    font-size: 200%;
+    animation-name: myanimation;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-delay: 2s;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    position: fixed;
+    z-index: 50;
+
+}
+
+.animatedbutton{
+    box-shadow: 0 4px 5px cyan;
+    transition: all 150ms ease-in-out;
+}
+
+.animatedbutton:active{
+    box-shadow: 0 1px 2px cyan;
+    transform: translateY(4px);
+}
+
+@keyframes myanimation {
+    0% {background-color: blue;
+        left: 0%}
+
+    50% {background-color: cyan;}
+
+    75% {background-color: blue;} 
+
+    100% {background-color: cyan;
+        left: 60%} 
+}
+
+/*mobile*/
+@media(width < 40rem){
+
+    thead {
+    border: none;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+}
+/* tr og td breytt í block til að gera töfluna að einum dálki*/
+tr {
+    display: block;
+    border-bottom: 1px solid var(--pico-color);
+}
+/* innihald td jafnað hægra megin til að data-label fái pláss */
+td,th {
+    display: block;
+    text-align: right;
+}
+/* ath! td::before bætir við efni fyrir framan innihald td */
+td::before, th::before {
+    content: attr(data-label);
+    float: left;
+}
+
+nav, nav ul {
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+nav{
+    position: fixed;
+    width: 80%;
+    max-height: 0;
+
+    overflow: hidden;
+    max-height: 0;
+    transition: all 400ms linear;
+}
+
+.menu-btn{
+    font-size: 3rem;
+    border: 1px solid black;
+    display: inline-block;
+    padding: 0.2rem 0.5rem;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 100;
+    background-color: rgba(10, 10, 135);
+}
+
+input[type=checkbox]:checked ~ nav{
+   max-height: 400px;
+
+
+}
+
+nav li,nav a{
+
+    width: 100%;
+    display: block;
+
+
+}
+
+nav a{
+
+    border-bottom: 1px solid black;
+    text-align: center;
+
+
+}
+}
